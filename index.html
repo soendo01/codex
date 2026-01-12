@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>オフライン出張買取サービス | らくらくリユース</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f3ef;
+      --text: #2b2b2b;
+      --accent: #b45309;
+      --accent-dark: #92400e;
+      --card: #ffffff;
+      --muted: #6b7280;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(120deg, rgba(180, 83, 9, 0.9), rgba(146, 64, 14, 0.9)), url("https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1600&q=80") center/cover;
+      color: #fff;
+      padding: 72px 24px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      margin-bottom: 16px;
+    }
+    header p {
+      max-width: 720px;
+      margin: 0 auto 24px;
+      font-size: 1.1rem;
+    }
+    .cta {
+      display: inline-flex;
+      gap: 12px;
+      align-items: center;
+      background: #fff;
+      color: var(--accent-dark);
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+    section {
+      margin-bottom: 56px;
+    }
+    .grid {
+      display: grid;
+      gap: 24px;
+    }
+    .grid.three {
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.1);
+    }
+    .card h3 {
+      margin-bottom: 12px;
+      color: var(--accent-dark);
+    }
+    .muted {
+      color: var(--muted);
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(180, 83, 9, 0.12);
+      color: var(--accent-dark);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .steps {
+      display: grid;
+      gap: 20px;
+    }
+    .step {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      background: var(--card);
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    }
+    .step span {
+      display: inline-flex;
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+    }
+    .contact {
+      background: #1f2937;
+      color: #fff;
+      padding: 32px;
+      border-radius: 24px;
+    }
+    .contact h2 {
+      margin-bottom: 12px;
+    }
+    .contact ul {
+      list-style: none;
+      margin-top: 16px;
+    }
+    .contact li {
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 640px) {
+      header {
+        padding: 56px 20px;
+      }
+      .step {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>オフライン出張買取サービス らくらくリユース</h1>
+    <p>
+      ネットが苦手でも大丈夫。電話一本でご自宅へ訪問し、その場で査定・現金化。
+      店舗に持ち込めない大型家電や家具もスタッフが丁寧に搬出します。
+    </p>
+    <a class="cta" href="#contact">無料で相談する</a>
+  </header>
+
+  <main>
+    <section>
+      <span class="badge">選ばれる理由</span>
+      <div class="grid three">
+        <div class="card">
+          <h3>完全オフライン対応</h3>
+          <p>電話予約のみで完結。スマホ操作が不要なのでご家族の代行予約も可能です。</p>
+        </div>
+        <div class="card">
+          <h3>即日〜翌日訪問</h3>
+          <p>最短当日でスピード対応。急な引っ越しや遺品整理にも柔軟に対応します。</p>
+        </div>
+        <div class="card">
+          <h3>その場で現金支払い</h3>
+          <p>査定額にご納得いただければ即現金。銀行手続き不要で安心です。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">買取できるもの</span>
+      <div class="grid three">
+        <div class="card">
+          <h3>家電・デジタル機器</h3>
+          <p class="muted">冷蔵庫／洗濯機／テレビ／パソコン／カメラ ほか</p>
+        </div>
+        <div class="card">
+          <h3>家具・インテリア</h3>
+          <p class="muted">ソファ／食器棚／ベッド／照明／ラグ ほか</p>
+        </div>
+        <div class="card">
+          <h3>趣味・コレクション</h3>
+          <p class="muted">楽器／スポーツ用品／ブランド品／骨董品 ほか</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">ご利用の流れ</span>
+      <div class="steps">
+        <div class="step">
+          <span>1</span>
+          <div>
+            <h3>お電話でご予約</h3>
+            <p class="muted">ご希望日時と買取品の種類をお伝えください。概算金額もお伝えします。</p>
+          </div>
+        </div>
+        <div class="step">
+          <span>2</span>
+          <div>
+            <h3>訪問・査定</h3>
+            <p class="muted">専門スタッフがご自宅へ伺い、1点ずつ丁寧に査定します。</p>
+          </div>
+        </div>
+        <div class="step">
+          <span>3</span>
+          <div>
+            <h3>ご成約・お支払い</h3>
+            <p class="muted">ご納得いただければその場で現金お支払い。搬出までお任せください。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>無料相談・ご予約</h2>
+      <p>営業時間 9:00〜19:00（年中無休）</p>
+      <ul>
+        <li>電話：<strong>0120-XXX-YYY</strong></li>
+        <li>受付担当：山田</li>
+        <li>対応エリア：東京・神奈川・埼玉・千葉</li>
+      </ul>
+      <p class="muted">※オンライン申込は行っておりません。お電話でお気軽にご相談ください。</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2024 らくらくリユース｜オフライン出張買取サービス</p>
+  </footer>
+</body>
+</html>
